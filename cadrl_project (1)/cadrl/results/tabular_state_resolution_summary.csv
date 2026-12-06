@@ -1,0 +1,5 @@
+,fuel at 8% missed (g/event),fuel at 12% missed (g/event),fuel at 16% missed (g/event)
+first crossing (risk),3.88,2.53,2.23
+coarse risk bins (90 states),5.59,3.34,2.51
+risk step 1.0 (180 states),6.96,3.81,2.69
+risk step 0.5 (270+ states),7.06,4.62,2.88

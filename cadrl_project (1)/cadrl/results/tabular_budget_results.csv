@@ -1,0 +1,5 @@
+budget_pct,lam,feasible_on_train,TEST_missed_pct,TEST_missed_std,approx_upper95,TEST_maneuver_pct,TEST_fuel_per_event_g
+5,2.0,True,7.73,0.56,12.64,45.13,5.58
+10,2.0,True,7.73,0.56,12.64,45.13,5.58
+15,1.0,True,11.27,1.49,16.51,30.28,3.9
+20,0.75,True,16.0,3.0,21.76,22.4,2.71

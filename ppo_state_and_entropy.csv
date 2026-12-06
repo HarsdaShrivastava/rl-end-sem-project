@@ -1,0 +1,7 @@
+setting,seeds,train_missed,TEST_missed,TEST_missed_sd,gap_test_minus_train,TEST_maneuver_pct,TEST_fuel_g,TEST_fuel_sd,table
+rich + GBM state (main),5,10.27,17.6,1.8,7.33,20.98,2.26,0.14,state
+rich state (no GBM score),5,11.89,16.13,2.68,4.24,21.14,2.32,0.19,state
+minimal state,5,9.19,11.2,1.52,2.01,24.18,2.72,0.21,state
+entropy 0,5,9.46,15.07,2.03,5.61,22.9,2.44,0.14,entropy
+entropy 0.01 (main),5,10.27,17.6,1.8,7.33,20.98,2.26,0.14,entropy
+entropy 0.05,5,10.54,16.13,2.47,5.59,22.14,2.36,0.26,entropy

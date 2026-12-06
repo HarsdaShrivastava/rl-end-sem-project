@@ -1,0 +1,6 @@
+budget_pct,seeds,train_missed,train_sd,TEST_missed,TEST_sd,TEST_maneuver_pct,TEST_fuel_g,TEST_fuel_sd,lambda,TEST_minus_train,TEST_upper95_of_mean,met_on_train,met_on_TEST
+5.0,5,7.57,1.81,14.13,2.42,25.4,2.66,0.19,3.81,6.57,19.53,False,False
+10.0,5,10.27,1.81,17.6,1.8,20.98,2.26,0.14,1.66,7.33,23.23,False,False
+15.0,5,17.57,5.06,25.73,7.58,16.44,1.87,0.25,0.97,8.17,32.55,False,False
+20.0,5,20.27,4.58,31.6,5.18,15.39,1.66,0.15,0.61,11.33,38.14,False,False
+30.0,5,31.62,10.58,39.07,10.18,13.62,1.44,0.29,0.48,7.45,46.34,False,False

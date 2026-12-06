@@ -1,0 +1,6 @@
+,15% missed,18% missed,22% missed,26% missed,30% missed
+Lagrangian PPO (rich + GBM state),2.56,2.24,2.05,1.86,1.72
+first crossing (risk),2.3,2.15,2.0,1.86,1.74
+cutoff at 2 days,2.91,2.37,2.16,2.01,1.88
+supervised GBM (4 budget points),2.44,2.2,,,
+tabular Q-learning (mean over seeds),2.96,2.57,2.3,2.02,1.74

@@ -1,0 +1,8 @@
+risk_level_log10,pct_of_high_risk_events_visible_dev,pct_of_high_risk_events_visible_test
+-4.0,9.7,17.3
+-5.0,39.8,44.7
+-6.0,80.6,84.0
+-8.0,93.5,92.7
+-10.0,96.8,94.0
+-15.0,97.8,96.0
+-29.9,100.0,96.7
